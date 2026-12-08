@@ -1,0 +1,11 @@
+measure,value,prereg_status
+rc_count: events,40.0,frozen
+rc_count: events in cells with missing growth covariates,24.0,frozen
+rc_count_nobd: events,25.0,frozen
+rc_count_nobd: events in cells with missing growth covariates,18.0,frozen
+cells (county or state x group x period),53755.0,frozen
+establishment-quarters (sum of establishments at t-1),235364.0,frozen
+"rc_count: petitions per 1,000 establishment-quarters",0.16994952499107766,frozen
+"rc_count_nobd: petitions per 1,000 establishment-quarters",0.10621845311942353,frozen
+rc_rm_count: events from 2023Q3,9.0,frozen
+rc_count: events from 2023Q3,8.0,frozen

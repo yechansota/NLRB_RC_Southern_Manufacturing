@@ -1,0 +1,275 @@
+# Single source of truth for every analysis choice. Freeze with `python scripts/freeze.py`
+# after the build and feasibility stages; log any later edit in outputs/deviation_log.md first.
+
+meta:
+  project: "Labor-market conditions and NLRB representation petitions in Southern manufacturing"
+  short_name: "NLRB_RC_Southern_Manufacturing"
+  prereg_version: "2.3"
+  status: "frozen"
+  frozen_at_utc: "2026-12-08T03:51:18Z"
+  analysis_mode: "descriptive"   # set by scripts/freeze.py: "confirmatory", or "descriptive" when the stop rules call for it
+  changelog:
+    - "1.0: original protocol (county x industry x quarter; Poisson -> negative binomial; national CPI-U real wage growth as key predictor)."
+    - "2.0 (before any data were collected): (a) wage growth in log form; with year-quarter FE and one national deflator real and nominal growth are identical, so Model A vs B is an identity check only; real-wage content tested through H2a/H2b and a division-CPI sensitivity (2019Q1+);
+       (b) primary estimator Poisson QMLE (PPML) with state + industry + year-quarter FE and county-clustered SEs; county FE, negative binomial (unconditional, never HHG) as sensitivities;
+       (c) prior RC never enters county-FE models; (d) QCEW suppression treated as missing X, stop rule event-weighted, three missing-X strategies reported, NLRB Unclassified cases counted;
+       (e) RC+RM, new-organizing-only and campaign-episode outcomes; industry x year and core x post-2023Q4 sensitivities; pre/post Cemex split;
+       (f) free-offset test, unit-size outcome (PPML), employment-exposure subsample flagged; (g) CA charges split by section and charging party;
+       (h) OSHA ITA establishment match as Tier 3 NAICS evidence, multi-site rule; (i) validation with a forecastable specification, 2025 shutdown flag;
+       (j) numeric stop rules and a simulation-based precision rule, X-Y descriptive figures moved after the freeze; (k) 3359 split from 335 (335R = 335 - 3359);
+       (l) history from 2013Q1 for all sources; (m) binary outcome with complementary log-log link and log-establishment offset."
+    - "2.1 (before any outcome analysis): Texas removed from the scope; the study covers five Southeastern states (GA, AL, SC, NC, TN). H5 (Texas interaction) and the five-state and Texas-only sensitivities removed; West South Central CPI series dropped."
+    - "2.2 (before any outcome-predictor analysis; decided after the data looks in docs/DATA_ACCESS_LOG.md, entries 1-6): two H3 measurement sensitivities, S_ca_any (any 8(a)(1)/(3) charge in the window) and S_ca_employers (distinct charged employers in the window), because one dispute can yield several CA case numbers (32.5% of CA cases in the five states are same-day multi-charge filings against one employer). Stop rules tied to their remedy: event count and classified share are coding-limited (descriptive only if they still fail once every RC case in the period is reviewed); missing covariates and precision follow the simplification order; state and group concentration are warnings; the H4 group rule gates H4 only. Validation reports calibration bins only when the test period has at least 50 observed events. Secondary rolling-origin check (access log entry 10, no new data look): each test year 2018-2023 is forecast from all earlier years from 2015 (the 2024-2025 holdout stays untouched); baseline and covariate forecasts are compared with Poisson deviance, log score and ranked probability score, with county-cluster bootstrap CIs, overall and by state, industry group and event cells; report only, never used to choose a model. Assisted NAICS coding (access log entry 11): first-pass suggestions drafted with an AI tool (Claude, Anthropic) from case records and public documents, never from predictor data; the coder assigns every code and suggestions never carry High; a 10% blind sample of RC 2015-2025 (seed 20261117, equal allocation by keyword signal) was drawn before any suggestion and stays sealed until coded; coder-suggestion agreement is reported."
+    - "2.3 (before any outcome-predictor analysis; decided after the looks in docs/DATA_ACCESS_LOG.md, entry 12, which include the author's counts of RM petitions before and after Cemex and of draft-coded target RC petitions): (a) a code counts as reviewed only with the reviewer's initials (naics_reviewer); codes entered without initials are drafts and stay unreviewed; (b) blind cases whose employer shows a suggestion or draft in another case are recorded as exposed before unsealing, and agreement is also reported for unexposed cases; (c) a second human coder codes a stratified 10% of RC/RM cases plus every boundary case from the evidence columns only; human-human agreement and kappa are reported before adjudication, or the absence of a second coder is reported as a limitation; (d) sensitivities S_ca_donut (charges in [t-4, t-2]), S_ca_spillover (a13 charges in other counties of the same state and group; a draft that removed the petitioned employer's own charges was not adopted because it needs the outcome to define the covariate), S_emp_asymmetry (growth and contraction separately, Wald test of equal slopes), S_rc_rm_post_cemex (RC+RM in 2023Q3-2025Q4, reported in the main text beside S_post_cemex) and S_boundary_excl (outcome without boundary cases); the feasibility report adds boundary-case bounds to the event count (report only; the stop rule is unchanged); (e) conditional S_qwi_fill (Census QWI for QCEW-suppressed cells), run only if implemented and tested before the freeze; (f) exclusion list: 10-RC-305694, an NLRB system test record; (g) input check: feasibility blocks when a primary covariate has fewer than two distinct values in the model sample (found when a build without OSHA ITA files left the prior-charge measures empty); boundary bounds read the flag correctly from the assignment file; (h) descriptive path: when a coding-limited stop rule still fails with every RC case in the period reviewed, scripts/freeze.py --descriptive records analysis_mode \"descriptive\" and the models stage produces counts and rates by covariate bin (section descriptive) instead of models and tests; decided after the feasibility results of 2026-12-06, before any outcome-covariate association was computed; (i) OSHA ITA matching counts a matched record with a non-target NAICS as its own label, so a match that mixes target and non-target establishments is a conflict and yields no group (it was read as a single target group before); this changes automated groups for unreviewed CA charges and therefore the prior-charge measures; coding manual rule 9 (NAICS index for aircraft seating, buses and armature rewinding); found during the review of QA S2-12 on 2026-12-07, before any outcome-covariate association was computed."
+
+scope:
+  states: [GA, AL, SC, NC, TN]
+  state_fips: {GA: "13", AL: "01", SC: "45", NC: "37", TN: "47"}
+  outcome_start: "2015Q1"
+  outcome_end: "2025Q4"
+  history_start: "2013Q1"
+  cemex_split: "2023Q3"
+  post_campaign_start: "2023Q4"
+
+industries:
+  groups:
+    "3361": {label: "Motor vehicle manufacturing", role: core, naics_prefixes: ["3361"], qcew: {code: "3361", level: 4}}
+    "3362": {label: "Motor vehicle body and trailer manufacturing", role: core, naics_prefixes: ["3362"], qcew: {code: "3362", level: 4}}
+    "3363": {label: "Motor vehicle parts manufacturing", role: core, naics_prefixes: ["3363"], qcew: {code: "3363", level: 4}}
+    "3364": {label: "Aerospace product and parts manufacturing", role: core, naics_prefixes: ["3364"], qcew: {code: "3364", level: 4}}
+    "333": {label: "Machinery manufacturing", role: adjacent, naics_prefixes: ["333"], qcew: {code: "333", level: 3}}
+    "3359": {label: "Other electrical equipment and components, incl. batteries", role: adjacent, naics_prefixes: ["3359"], qcew: {code: "3359", level: 4}}
+    "335R": {label: "Electrical equipment and appliances excl. 3359", role: adjacent, naics_prefixes: ["3351", "3352", "3353"], qcew: {minus: ["335", "3359"]}}
+  excluded_prefixes: ["3365", "3369"]
+  qcew_codes: ["333", "335", "336", "3351", "3352", "3353", "3359", "3361", "3362", "3363", "3364"]
+
+network:
+  user_agent: "nlrb-rc-southern-mfg/2.0 research pipeline"
+  contact_email: ""
+  timeout: 300
+  retries: 4
+  backoff_seconds: 10
+
+nlrb:
+  source: labordata
+  labordata_url: "https://github.com/labordata/nlrb-data/releases/download/nightly/nlrb.db.zip"
+  raw_file: "nlrb/nlrb.db.zip"
+  export_glob: "nlrb/exports/*.csv"
+  case_types: [RC, RM, RD, CA]
+  date_start: "2013-01-01"
+  date_end: "2025-12-31"
+  uaw_regex: "\\bUAW\\b|united auto(?:mobile)? workers|automobile,? aerospace"
+  addon_regex: "self[- ]?determination|armour[- ]globe|existing (?:bargaining |collective[- ]bargaining )?unit|accret"
+  refusal_to_recognize_regex: "refusal to recognize"
+  campaign_window_days: 180
+  exclude_cases:  # removed from every analysis table; reason recorded in outputs/review/case_review_log.csv
+    - {case_number: "10-RC-305694", reason: "NLRB system test record (employer name reads as a software test entry); access log entry 11"}
+  shutdown_window: ["2025-10-01", "2025-11-12"]
+  spotcheck_n: 30
+  spotcheck_seed: 20261117
+
+geography:
+  county_list_url: "https://www2.census.gov/geo/docs/reference/codes2020/national_county2020.txt"
+  place_county_url: "https://www2.census.gov/geo/docs/reference/codes2020/national_place_by_county2020.txt"
+  zcta_county_url: "https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt"
+  geocoder_url: "https://geocoding.geo.census.gov/geocoder/geographies/addressbatch"
+  geocoder_benchmark: "Public_AR_Current"
+  geocoder_vintage: "Current_Current"
+  geocoder_batch: 1000
+  use_geocoder: true
+  zcta_share_medium: 0.95
+  zcta_share_low: 0.50
+  main_tiers: [High, Medium]
+
+osha:
+  urls:
+    2016: "https://www.osha.gov/sites/default/files/ITA%20Data%20CY%202016.zip"
+    2017: "https://www.osha.gov/sites/default/files/ITA%20Data%20CY%202017.zip"
+    2018: "https://www.osha.gov/sites/default/files/ITA%20Data%20CY%202018.zip"
+    2019: "https://www.osha.gov/sites/default/files/ITA%20Data%20CY%202019.zip"
+    2020: "https://www.osha.gov/sites/default/files/ITA-Data-CY-2020.zip"
+    2021: "https://www.osha.gov/sites/default/files/ITA-data-cy2021.zip"
+    2022: "https://www.osha.gov/sites/default/files/ITA-data-cy2022.zip"
+    2023: "https://www.osha.gov/sites/default/files/ITA_300A_Summary_Data_2023_through_12-31-2024.zip"
+    2024: "https://www.osha.gov/sites/default/files/ITA_300A_Summary_Data_2024_through_12-31-2025.zip"
+    2025: "https://www.osha.gov/sites/default/largefiles/ITA_300A_Summary_Data_2025_through_08-31-2026.csv"
+
+naics_coding:
+  fuzzy_threshold: 92
+  min_name_chars: 4
+  auto_confidence: {exact_zip: Medium, exact_city: Low, fuzzy_zip: Low, fuzzy_city: Low, keyword: Low}
+  main_tiers: [High, Medium]
+  review_all_case_types: [RC, RM]
+  audit_sample_n: 200
+  audit_seed: 20261117
+
+qcew:
+  source: zip
+  zip_url: "https://data.bls.gov/cew/data/files/{year}/csv/{year}_qtrly_by_industry.zip"
+  api_url: "https://data.bls.gov/cew/data/api/{year}/{qtr}/industry/{code}.csv"
+  first_year: 2013
+  last_year: 2025
+  own_code: "5"
+  agglvl_county: {3: "75", 4: "76"}
+  agglvl_state: {3: "55", 4: "56"}
+  jump_flag_abs_log: 0.5
+
+cpi:
+  api_v1: "https://api.bls.gov/publicAPI/v1/timeseries/data/"
+  api_v2: "https://api.bls.gov/publicAPI/v2/timeseries/data/"
+  series:
+    national: "CUUR0000SA0"
+    south: "CUUR0300SA0"
+    south_atlantic: "CUUR0350SA0"
+    east_south_central: "CUUR0360SA0"
+  first_year: 2012
+  last_year: 2025
+  base_year: 2024
+  primary: national
+  division_of_state: {GA: south_atlantic, NC: south_atlantic, SC: south_atlantic, AL: east_south_central, TN: east_south_central}
+  division_first_quarter: "2018Q1"
+
+panel:
+  plan: A
+  plans: {A: county_group_quarter, B: county_group_year, C: state_group_quarter}
+  ca_windows: [1, 4, 8]
+  rc_window: 4
+  missing_x: complete
+  missing_x_strategies: [complete, indicator, state_impute]
+
+feasibility:
+  min_total_rc: 50
+  min_group_events_for_interaction: 20
+  min_classified_share: 0.50
+  max_event_weighted_x_missing: 0.35
+  max_single_state_share: 0.60
+  max_single_group_share: 0.60
+  simulation: {draws: 200, irr_per_sd: 1.25, max_ci_ratio: 2.0, seed: 20261117}
+  flip_check_drop_top_cells: 5
+  simplification_order: ["quarter -> year", "county -> state", "industry groups -> core/adjacent", "regression -> descriptive"]
+  remedies: {total_rc_events_in_panel: coding, rc_naics_classified_share: coding, event_weighted_x_missing_share: aggregation, sim_median_ci_ratio_per_sd: aggregation}
+  warnings: [state_event_share_max, group_event_share_max]
+  h4_condition: groups_eligible_for_interaction
+
+models:
+  primary:
+    id: D
+    estimator: ppml
+    outcome: rc_count
+    x: [emp_growth_l1, wage_growth_l1, prior_ca_a13_4q, prior_ca_a5_4q, prior_rc_4q]
+    fe: [state, group, yq]
+    offset: log_estab_l1
+    cluster: county_fips
+    sample: {tiers: [High, Medium], groups: all, states: all, start: "2015Q1", end: "2025Q4"}
+  inference: {alpha: 0.05, family: [H1, H2, H3], adjustment: holm, min_clusters: 30, fallback_vcov: hetero}
+  estimators:
+    ppml: {package: pyfixest, fixef_rm: singleton, note: "Poisson QMLE; all-zero FE groups dropped"}
+    nb: {package: statsmodels, model: NB2, fe: dummies, note: "unconditional NB with FE dummies; never HHG conditional FE NB"}
+    cloglog: {package: statsmodels, link: cloglog, note: "binary any-RC outcome with log-establishment offset"}
+    hurdle: {zero_part: cloglog, count_part: zero_truncated_poisson, count_fe: [state, group], count_trend: true, min_positive_cells: 30}
+  hypotheses:
+    H1: {model: D, term: emp_growth_l1}
+    H2: {model: D, term: wage_growth_l1}
+    H2a: {model: S_wage_decline, term: real_wage_decline_l1}
+    H2b: {model: S_wage_decline_count, term: real_wage_decline_count_4q}
+    H3: {model: D, term: prior_ca_a13_4q}
+    H4: {model: E_ca_by_group, term: "prior_ca_a13_4q:group"}
+  ladder:
+    A: {x: [emp_growth_l1, wage_growth_l1]}
+    B: {x: [emp_growth_l1, real_wage_growth_l1]}
+    B_ratio: {x: [emp_growth_l1, real_wage_growth_ratio_l1]}
+    C: {x: [emp_growth_l1, wage_growth_l1, prior_ca_a13_4q, prior_ca_a5_4q]}
+    E_ca_by_group: {interaction: {var: prior_ca_a13_4q, by: group}, min_events_per_level: 20}
+    E_wage_by_group: {interaction: {var: wage_growth_l1, by: group}, min_events_per_level: 20}
+  sensitivity:
+    - {id: S_nb, estimator: nb}
+    - {id: S_county_fe, fe: [county_fips, group, yq], drop_x: [prior_rc_4q]}
+    - {id: S_group_year_fe, fe: [state, group_year, yq]}
+    - {id: S_core_post, add_x: [core_post]}
+    - {id: S_free_offset, offset: null, add_x: [log_estab_l1]}
+    - {id: S_emp_exposure, offset: log_emp_l1}
+    - {id: S_cloglog, estimator: cloglog, outcome: rc_any}
+    - {id: S_hurdle, estimator: hurdle}
+    - {id: S_unique_employer, outcome: rc_unique_employer}
+    - {id: S_episode, outcome: rc_episode}
+    - {id: S_new_organizing, outcome: rc_new}
+    - {id: S_rc_rm, outcome: rc_rm_count}
+    - {id: S_unit_size, outcome: rc_unit_emp}
+    - {id: S_wage_pct, replace_x: {wage_growth_l1: wage_growth_pct_l1, emp_growth_l1: emp_growth_pct_l1}}
+    - {id: S_wage_decline, replace_x: {wage_growth_l1: real_wage_decline_l1}}
+    - {id: S_wage_decline_count, replace_x: {wage_growth_l1: real_wage_decline_count_4q}}
+    - {id: S_wage_division, replace_x: {wage_growth_l1: real_wage_growth_div_l1}, sample: {start: "2019Q1"}}
+    - {id: S_ca_1q, replace_x: {prior_ca_a13_4q: prior_ca_a13_1q, prior_ca_a5_4q: prior_ca_a5_1q}}
+    - {id: S_ca_8q, replace_x: {prior_ca_a13_4q: prior_ca_a13_8q, prior_ca_a5_4q: prior_ca_a5_8q}}
+    - {id: S_ca_all, replace_x: {prior_ca_a13_4q: prior_ca_all_4q}, drop_x: [prior_ca_a5_4q]}
+    - {id: S_ca_union, replace_x: {prior_ca_a13_4q: prior_ca_union_4q}, drop_x: [prior_ca_a5_4q]}
+    - {id: S_ca_any, replace_x: {prior_ca_a13_4q: prior_ca_a13any_4q}}
+    - {id: S_ca_employers, replace_x: {prior_ca_a13_4q: prior_ca_a13emp_4q}}
+    - {id: S_ca_donut, replace_x: {prior_ca_a13_4q: prior_ca_a13_d24, prior_ca_a5_4q: prior_ca_a5_d24}}
+    - {id: S_ca_spillover, add_x: [prior_ca_a13_other_4q]}
+    - {id: S_emp_asymmetry, drop_x: [emp_growth_l1], add_x: [emp_growth_pos_l1, emp_growth_neg_l1], wald_equal: [emp_growth_pos_l1, emp_growth_neg_l1]}
+    - {id: S_tier_high, sample: {tiers: [High]}}
+    - {id: S_tier_hml, sample: {tiers: [High, Medium, Low]}}
+    - {id: S_core_only, sample: {groups: core}}
+    - {id: S_adjacent_only, sample: {groups: adjacent}}
+    - {id: S_excl_3362, sample: {exclude_groups: ["3362"]}}
+    - {id: S_excl_333, sample: {exclude_groups: ["333"]}}
+    - {id: S_excl_335, sample: {exclude_groups: ["3359", "335R"]}}
+    - {id: S_loso, expand: leave_one_state_out}
+    - {id: S_excl_2020, sample: {exclude_years: [2020]}}
+    - {id: S_pre_cemex, sample: {end: "2023Q2"}}
+    - {id: S_post_cemex, sample: {start: "2023Q3"}}
+    - {id: S_rc_rm_post_cemex, outcome: rc_rm_count, sample: {start: "2023Q3"}}
+    - {id: S_boundary_excl, outcome: rc_count_nobd}
+    - {id: S_missing_indicator, missing_x: indicator}
+    - {id: S_missing_state_impute, missing_x: state_impute}
+
+  conditional:  # specified before the freeze; not run by src/models.py unless implemented and tested first
+    - id: S_qwi_fill
+      hypotheses: [H1, H2]
+      spec: "QCEW-suppressed emp_growth_l1 and wage_growth_l1 replaced by Census QWI growth: employment = mean of Emp and EmpEnd, average weekly wage = Payroll / (13 x that mean); a QWI value is used only when the status flags of its inputs are 1, 6 or 10 (published, no significant distortion)"
+      report: "agreement of QCEW and QWI growth on cells published by both (Pearson correlation, median absolute difference), and model D with the filled covariates"
+      condition: "runs only if QWI county x NAICS 4-digit (ownercode A05) files are obtained and the fill code is added and tested before the freeze; otherwise reported as not run"
+
+second_coder:
+  seed: 20261125
+  frac: 0.10
+  strata: keyword_signal  # as in the blind sample: manufacturing keyword signal vs none, over RC and RM cases
+  include_boundary: true  # plus every case with a 'decision:' flag visible when the sample is drawn
+  sample_file: second_coder_sample.json
+  workbook: second_coder_RC_RM.xlsx  # not named naics_review*, so the pipeline never reads it as coder input
+
+descriptive:
+  # Run instead of the models when the freeze records analysis_mode "descriptive" (stop rule fallback
+  # "regression -> descriptive", protocol section 7). Counts and rates only: no model, test, p-value or interval.
+  covariates: [emp_growth_l1, wage_growth_l1, prior_ca_a13_4q, prior_ca_a5_4q, prior_rc_4q]
+  count_covariates: [prior_ca_a13_4q, prior_ca_a5_4q, prior_rc_4q]   # bins 0, 1, 2 or more
+  continuous_bins: 5                                               # quintiles of observed cell values
+  outcomes: [rc_count, rc_count_nobd]                              # primary count; without boundary cases
+  post_cemex_outcome: rc_rm_count                                  # RC + RM from scope.cemex_split
+  exposure: estab_l1                                               # establishments at t-1 (the model offset)
+  rate_per: 1000                                                   # petitions per 1,000 establishment-quarters
+
+validation:
+  train: [2015, 2021]
+  validate: [2022, 2023]
+  holdout: [2024, 2025]
+  forecast_fe: [state, group, qtr]
+  trend: true
+  calibration_bins: 10
+  min_events_for_bins: 50
+  rolling_origin: {test_years: [2018, 2023], bootstrap: 999, seed: 20261117, min_clusters_flag: 30}
+
+prohibited_uses:
+  - "Estimating union support of individuals, the organizing likelihood of a specific workplace, or organizing targets."
+  - "Screening, ranking or monitoring employees or facilities."
+  - "Causal interpretation of any coefficient."
+  - "Describing a petition in a selected industry as a UAW petition without petitioner evidence."
+
+paths:
+  raw: "data/raw"
+  interim: "data/interim"
+  processed: "data/processed"
+  manual: "data/manual"
+  outputs: "outputs"
+  figures: "figures"

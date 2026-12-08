@@ -1,0 +1,14 @@
+check,pass,detail
+prereg_frozen,True,2026-12-08T03:51:18Z
+prereg_hash_matches_freeze_record,True,
+rc_in_panel_equals_panel_sum,True,"assignment=40, panel=40"
+emp_growth_l1_equals_log_emp_t1_minus_t5,True,"max |diff|=0.00e+00, n=300"
+offset_equals_log_estab_t1,True,max |diff|=0.00e+00
+prior_ca_a13_4q_recount,True,mismatches=0 of 300
+prior_ca_a13any_4q_recount,True,mismatches=0 of 300
+prior_ca_a13emp_4q_recount,True,mismatches=0 of 300
+descriptive_outputs_present,True,
+bins_add_up_to_events:rc_count,True,panel=40; bins=[40.0]
+bins_add_up_to_events:rc_count_nobd,True,panel=25; bins=[25.0]
+no_inference_in_descriptive_outputs,True,
+no_employer_level_columns_in_published_outputs,True,

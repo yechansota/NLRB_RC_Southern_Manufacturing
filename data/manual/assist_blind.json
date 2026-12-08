@@ -1,0 +1,459 @@
+{
+ "seed": 20261117,
+ "frac": 0.1,
+ "window": [
+  2015,
+  2025
+ ],
+ "case_type": "RC",
+ "drawn_at": "2026-11-24T20:20:36Z",
+ "strata": {
+  "signal": {
+   "N": 169,
+   "n": 38
+  },
+  "no_signal": {
+   "N": 596,
+   "n": 38
+  }
+ },
+ "cases": [
+  {
+   "case_number": "10-RC-144607",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-152954",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-153364",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-168589",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-176842",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-185050",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-189393",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-203896",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-210460",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-220689",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-231478",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-241960",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-245871",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-246046",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-280592",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-288854",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-301757",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-301792",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-304155",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-308188",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-308565",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-310798",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-311208",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-312258",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-313608",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-313759",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-314229",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-315367",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-322243",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-323590",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-341362",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-350817",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-355819",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-369944",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "15-RC-189243",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "15-RC-201471",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "15-RC-257099",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "15-RC-338795",
+   "stratum": "signal"
+  },
+  {
+   "case_number": "10-RC-154569",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-160991",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-172362",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-178307",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-179201",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-193021",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-201618",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-205153",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-215399",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-218038",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-218122",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-220145",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-223992",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-228544",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-245223",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-255436",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-269744",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-279628",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-281157",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-281238",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-287496",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-288396",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-305609",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-305917",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-326431",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-333156",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-340892",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-344930",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-345560",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-357427",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-365406",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "10-RC-368482",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "15-RC-190907",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "15-RC-282722",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "15-RC-317348",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "15-RC-338868",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "15-RC-358760",
+   "stratum": "no_signal"
+  },
+  {
+   "case_number": "15-RC-366955",
+   "stratum": "no_signal"
+  }
+ ],
+ "sealed_sha256": "1393a1fef3c88326b7d8a97f4e986c79681c37db132d0b7c1a5e141d8ee832f2",
+ "sealed_at": "2026-11-25T01:32:51Z",
+ "unsealed_at": "2026-12-06T18:52:37Z",
+ "exposure": {
+  "rule": "same employer_key, or same first distinctive word of the employer name, as a case outside the blind sample whose suggestion or draft code was visible",
+  "exposed": [
+   "10-RC-144607",
+   "10-RC-152954",
+   "10-RC-160991",
+   "10-RC-172362",
+   "10-RC-176842",
+   "10-RC-178307",
+   "10-RC-179201",
+   "10-RC-185050",
+   "10-RC-189393",
+   "10-RC-193021",
+   "10-RC-201618",
+   "10-RC-203896",
+   "10-RC-205153",
+   "10-RC-210460",
+   "10-RC-218122",
+   "10-RC-223992",
+   "10-RC-231478",
+   "10-RC-241960",
+   "10-RC-246046",
+   "10-RC-279628",
+   "10-RC-280592",
+   "10-RC-281157",
+   "10-RC-288396",
+   "10-RC-301757",
+   "10-RC-301792",
+   "10-RC-305609",
+   "10-RC-308565",
+   "10-RC-311208",
+   "10-RC-312258",
+   "10-RC-313759",
+   "10-RC-314229",
+   "10-RC-315367",
+   "10-RC-322243",
+   "10-RC-326431",
+   "10-RC-333156",
+   "10-RC-341362",
+   "10-RC-344930",
+   "10-RC-345560",
+   "10-RC-357427",
+   "10-RC-365406",
+   "10-RC-368482",
+   "10-RC-369944",
+   "15-RC-190907",
+   "15-RC-201471",
+   "15-RC-257099",
+   "15-RC-282722",
+   "15-RC-338795",
+   "15-RC-338868",
+   "15-RC-366955"
+  ],
+  "history": [
+   {
+    "at": "2026-11-25T10:47:07Z",
+    "added": [
+     "10-RC-144607",
+     "10-RC-152954",
+     "10-RC-160991",
+     "10-RC-172362",
+     "10-RC-176842",
+     "10-RC-178307",
+     "10-RC-179201",
+     "10-RC-185050",
+     "10-RC-189393",
+     "10-RC-193021",
+     "10-RC-201618",
+     "10-RC-203896",
+     "10-RC-205153",
+     "10-RC-210460",
+     "10-RC-218122",
+     "10-RC-223992",
+     "10-RC-231478",
+     "10-RC-241960",
+     "10-RC-246046",
+     "10-RC-279628",
+     "10-RC-280592",
+     "10-RC-281157",
+     "10-RC-288396",
+     "10-RC-301757",
+     "10-RC-301792",
+     "10-RC-305609",
+     "10-RC-308565",
+     "10-RC-311208",
+     "10-RC-312258",
+     "10-RC-313759",
+     "10-RC-314229",
+     "10-RC-315367",
+     "10-RC-322243",
+     "10-RC-326431",
+     "10-RC-333156",
+     "10-RC-341362",
+     "10-RC-344930",
+     "10-RC-345560",
+     "10-RC-357427",
+     "10-RC-365406",
+     "10-RC-368482",
+     "10-RC-369944",
+     "15-RC-190907",
+     "15-RC-201471",
+     "15-RC-257099",
+     "15-RC-282722",
+     "15-RC-338795",
+     "15-RC-338868",
+     "15-RC-366955"
+    ],
+    "basis": [
+     "assist_suggestions.csv (batch 1 open suggestions)",
+     "naics_review_RC_RM_coded_v2.xlsx (author's pre-filled drafts, received 2026-11-25)"
+    ]
+   },
+   {
+    "at": "2026-11-25T15:43:36Z",
+    "added": [],
+    "basis": [
+     "assist_suggestions.csv (batch 1 + batch 2 open suggestions)",
+     "coder columns in data/manual"
+    ]
+   },
+   {
+    "at": "2026-12-06T18:52:37Z",
+    "added": [],
+    "basis": [
+     "assist_suggestions.csv",
+     "coder columns"
+    ]
+   }
+  ]
+ }
+}

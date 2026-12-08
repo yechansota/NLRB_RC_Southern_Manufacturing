@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Labor-Market Conditions and NLRB Representation Petitions in Southern Manufacturing"
+abstract: "A pre-specified county x industry-group x quarter panel (GA, AL, SC, NC, TN; 2015Q1-2025Q4) linking lagged QCEW employment, wage and establishment measures and prior unfair-labor-practice charges to subsequent NLRB RC petition filing, built entirely from public data (NLRB case records, BLS QCEW and CPI, Census geography, OSHA ITA)."
+authors:
+  - family-names: Kim
+    given-names: Yechan
+    alias: Sean Kim
+repository-code: "https://github.com/yechansota/NLRB_RC_Southern_Manufacturing"
+license: MIT
+keywords:
+  - labor relations
+  - NLRB
+  - representation petitions
+  - QCEW
+  - Poisson pseudo-maximum likelihood
+  - pre-specified analysis

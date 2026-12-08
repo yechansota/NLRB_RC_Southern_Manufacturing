@@ -1,0 +1,26 @@
+# raw and derived data (re-created by the pipeline; see docs/DATA_SOURCES.md)
+data/raw/**
+!data/raw/README.md
+!data/raw/*/.gitkeep
+data/interim/**
+!data/interim/.gitkeep
+data/processed/**
+!data/processed/.gitkeep
+
+# case-level coding and review files (public NLRB records plus coder judgments; share deliberately, not by default)
+data/manual/naics_review.csv
+
+data/manual/second_coder_RC_RM.xlsx
+data/manual/backups/
+data/extracts/
+outputs/review/
+
+# local settings and secrets
+.env
+*.key
+.DS_Store
+~$*
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/

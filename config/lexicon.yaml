@@ -1,0 +1,15 @@
+# Keyword screen used only to prioritise manual NAICS review and to suggest Low-confidence codes.
+# Patterns are case-insensitive regular expressions applied to employer names and unit descriptions.
+
+groups:
+  "3361": ["automo(bile|tive) assembly", "vehicle assembly", "motor (vehicle|car) manufactur", "\\bassembly plant\\b", "truck manufactur", "heavy[- ]duty truck"]
+  "3362": ["\\btrailers?\\b", "truck bod(y|ies)", "\\bbus (body|bodies|manufactur)", "school bus", "motor ?home", "recreational vehicle", "\\bbody company\\b"]
+  "3363": ["auto(motive)? parts", "\\bseating\\b", "\\bstamping", "\\baxles?\\b", "transmission", "powertrain", "\\bbrakes?\\b", "steering", "suspension", "drive ?train", "air ?bag", "seat ?belt", "\\bexhaust", "emissions? control", "wir(e|ing) harness", "front[- ]end module", "thermal systems", "interior systems", "automotive components", "automotive systems"]
+  "3364": ["aerospace", "aircraft", "aviation (manufactur|systems)", "avionics", "aerostructure", "helicopter", "rotorcraft", "jet engine", "\\bmissiles?\\b", "space systems", "landing systems"]
+  "333": ["machinery", "machine (shop|works|tool)", "equipment manufactur", "\\bcompressors?\\b", "\\bpumps?\\b", "\\bhvac\\b", "\\bturbines?\\b", "agricultural equipment", "construction equipment", "\\bconveyors?\\b", "diesel engines?"]
+  "3359": ["\\bbatter(y|ies)\\b", "battery cells?", "wire (and|&) cable", "\\bcable\\b", "wiring devices?", "carbon (and|&) graphite"]
+  "335R": ["electrical equipment", "\\btransformers?\\b", "switchgear", "motors? (and|&) generators?", "\\bappliances?\\b", "lighting (fixture|equipment)"]
+
+generic_manufacturing: ["manufactur", "production (and|&) maintenance", "\\bplant\\b", "assembl", "fabricat", "\\bfoundry\\b", "machinist", "\\bindustries\\b", "\\bindustrial\\b"]
+
+non_target_hints: ["hospital", "health ?care", "nursing", "rehabilitation", "medical", "university", "college", "\\bschools?\\b", "postal service", "\\bhotel", "restaurant", "casino", "security services", "\\btransit\\b", "airlines?", "logistics", "warehous", "staffing", "starbucks", "\\bretail", "grocery", "construction company", "electrical contractor"]

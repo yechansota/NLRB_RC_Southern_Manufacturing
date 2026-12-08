@@ -1,0 +1,12 @@
+naics_status,naics_confidence,county_confidence,n
+non_target,High,High,20
+non_target,High,Medium,19
+non_target,High,Unclassified,9
+non_target,Medium,High,283
+non_target,Medium,Low,5
+non_target,Medium,Medium,297
+non_target,Medium,Unclassified,84
+target,High,High,24
+target,High,Medium,16
+target,Medium,High,2
+target,Medium,Medium,5

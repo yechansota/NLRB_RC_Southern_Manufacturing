@@ -1,0 +1,24 @@
+check,value,threshold,rule,pass,action,remedy,note,plan,prereg_status
+total_rc_events_in_panel,40.0,50.0,>=,False,block,coding,,A,draft
+rc_naics_classified_share,1.0,0.5,>=,True,block,coding,764/764 RC cases in period,A,draft
+target_rc_county_coded_share,1.0,,report,,report,,,A,draft
+event_weighted_x_missing_share,0.6,0.35,<=,False,block,aggregation,"emp_growth_l1,wage_growth_l1",A,draft
+state_event_share_max,0.4,0.6,<=,True,warn,,TN,A,draft
+group_event_share_max,0.25,0.6,<=,True,warn,,333,A,draft
+x_distinct_values:emp_growth_l1,9670.0,2.0,>=,True,block,inputs,,A,draft
+x_distinct_values:wage_growth_l1,10502.0,2.0,>=,True,block,inputs,,A,draft
+x_distinct_values:prior_ca_a13_4q,11.0,2.0,>=,True,block,inputs,,A,draft
+x_distinct_values:prior_ca_a5_4q,4.0,2.0,>=,True,block,inputs,,A,draft
+x_distinct_values:prior_rc_4q,3.0,2.0,>=,True,block,inputs,,A,draft
+groups_eligible_for_interaction,0.0,2.0,>=,False,condition,,,A,draft
+boundary_events_in_panel,15.0,,report,,report,,52 boundary RC cases in period,A,draft
+total_rc_events_without_boundary,25.0,50.0,report,,report,,lower bound: every boundary case in the panel removed,A,draft
+boundary_cases_coded_non_target,32.0,,report,,report,,upper bound 72 if all were target and in the panel (county and exposure not checked),A,draft
+rc_assignment:not_target_industry,717.0,,report,,report,,,A,draft
+rc_assignment:outside_outcome_period,151.0,,report,,report,,,A,draft
+rc_assignment:in_panel,40.0,,report,,report,,,A,draft
+rc_assignment:no_qcew_exposure_at_t_minus_1,7.0,,report,,report,,,A,draft
+sim_median_ci_ratio_per_sd:emp_growth_l1,3.349882419144534,2.0,<=,False,block,aggregation,"power=0.39, coverage=0.68, draws=190, true IRR/SD=1.25",A,draft
+sim_median_ci_ratio_per_sd:wage_growth_l1,3.264792402532664,2.0,<=,False,block,aggregation,"power=0.33, coverage=0.68, draws=190, true IRR/SD=1.25",A,draft
+sim_median_ci_ratio_per_sd:prior_ca_a13_4q,1.3079867818220756,2.0,<=,True,block,aggregation,"power=0.93, coverage=0.39, draws=190, true IRR/SD=1.25",A,draft
+rc_review_complete_share,1.0,,report,,report,,764/764 RC cases in period reviewed,A,draft

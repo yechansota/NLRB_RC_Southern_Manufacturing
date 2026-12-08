@@ -1,0 +1,77 @@
+case_number,stratum,naics_assigned,naics_level,naics_confidence,industry_group,naics_reviewer,naics_review_date,assist_group,assist_tier,coder_cat,assist_cat,coder_target,assist_target,weight,exposed
+10-RC-144607,signal,331221,6,High,non-target,YK,2026-12-06,non-target,High candidate,non-target,non-target,not target,not target,4.447368421052632,1
+10-RC-152954,signal,336390,6,High,3363,YK,2026-12-06,3363,Medium,3363,3363,target,target,4.447368421052632,1
+10-RC-153364,signal,561210,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,0
+10-RC-168589,signal,561210,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,0
+10-RC-176842,signal,311612,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,1
+10-RC-185050,signal,336390,6,High,3363,YK,2026-12-06,3363,Medium,3363,3363,target,target,4.447368421052632,1
+10-RC-189393,signal,488210,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,1
+10-RC-203896,signal,562910,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,1
+10-RC-210460,signal,561210,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,1
+10-RC-220689,signal,423510,6,High,non-target,YK,2026-12-06,non-target,High candidate,non-target,non-target,not target,not target,4.447368421052632,0
+10-RC-231478,signal,562111,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,1
+10-RC-241960,signal,336110,6,High,3361,YK,2026-12-06,3361,High candidate,3361,3361,target,target,4.447368421052632,1
+10-RC-245871,signal,238150,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,0
+10-RC-246046,signal,336413,6,High,3364,YK,2026-12-06,3364,Medium,3364,3364,target,target,4.447368421052632,1
+10-RC-280592,signal,238220,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,1
+10-RC-288854,signal,332119,6,High,non-target,YK,2026-12-06,non-target,High candidate,non-target,non-target,not target,not target,4.447368421052632,0
+10-RC-301757,signal,238220,6,High,non-target,YK,2026-12-06,333,Medium,non-target,333,not target,target,4.447368421052632,1
+10-RC-301792,signal,336412,6,High,3364,YK,2026-12-06,3364,High candidate,3364,3364,target,target,4.447368421052632,1
+10-RC-304155,signal,488119,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,0
+10-RC-308188,signal,333415,6,High,333,YK,2026-12-06,333,Medium,333,333,target,target,4.447368421052632,0
+10-RC-308565,signal,423390,6,Medium,non-target,YK,2026-12-06,,Unclassified,non-target,unclassified,not target,not target,4.447368421052632,1
+10-RC-310798,signal,333415,6,High,333,YK,2026-12-06,333,High candidate,333,333,target,target,4.447368421052632,0
+10-RC-311208,signal,311612,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,1
+10-RC-312258,signal,485410,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,1
+10-RC-313608,signal,326199,6,High,non-target,YK,2026-12-06,non-target,Low,non-target,non-target,not target,not target,4.447368421052632,0
+10-RC-313759,signal,488190,6,High,non-target,YK,2026-12-06,3364,Low,non-target,3364,not target,target,4.447368421052632,1
+10-RC-314229,signal,488190,6,High,non-target,YK,2026-12-06,non-target,Low,non-target,non-target,not target,not target,4.447368421052632,1
+10-RC-315367,signal,336120,6,High,3361,YK,2026-12-06,3361,Medium,3361,3361,target,target,4.447368421052632,1
+10-RC-322243,signal,517111,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,1
+10-RC-323590,signal,517111,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,0
+10-RC-341362,signal,212390,6,High,non-target,YK,2026-12-06,non-target,Low,non-target,non-target,not target,not target,4.447368421052632,1
+10-RC-350817,signal,444240,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,0
+10-RC-355819,signal,325199,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,0
+10-RC-369944,signal,212390,6,High,non-target,YK,2026-12-06,non-target,Low,non-target,non-target,not target,not target,4.447368421052632,1
+15-RC-189243,signal,321113,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,0
+15-RC-201471,signal,312120,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,1
+15-RC-257099,signal,488190,6,High,non-target,YK,2026-12-06,3364,Medium,non-target,3364,not target,target,4.447368421052632,1
+15-RC-338795,signal,311615,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,4.447368421052632,1
+10-RC-154569,no_signal,423510,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,0
+10-RC-160991,no_signal,561320,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-172362,no_signal,561720,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-178307,no_signal,531312,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-179201,no_signal,562111,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-193021,no_signal,541512,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-201618,no_signal,561612,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-205153,no_signal,621991,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-215399,no_signal,336120,6,High,3361,YK,2026-12-06,3361,High candidate,3361,3361,target,target,15.68421052631579,0
+10-RC-218038,no_signal,561210,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,0
+10-RC-218122,no_signal,221210,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-220145,no_signal,221122,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,0
+10-RC-223992,no_signal,561210,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-228544,no_signal,722310,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,0
+10-RC-245223,no_signal,611512,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,0
+10-RC-255436,no_signal,541330,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,0
+10-RC-269744,no_signal,561612,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,0
+10-RC-279628,no_signal,561612,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-281157,no_signal,424490,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-281238,no_signal,322220,6,High,non-target,YK,2026-12-06,non-target,Low,non-target,non-target,not target,not target,15.68421052631579,0
+10-RC-287496,no_signal,312140,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,0
+10-RC-288396,no_signal,221210,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-305609,no_signal,221122,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-305917,no_signal,561720,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,0
+10-RC-326431,no_signal,561612,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-333156,no_signal,621991,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-340892,no_signal,813319,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,0
+10-RC-344930,no_signal,561612,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-345560,no_signal,722515,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-357427,no_signal,459110,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-365406,no_signal,722515,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+10-RC-368482,no_signal,522110,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+15-RC-190907,no_signal,562111,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+15-RC-282722,no_signal,485410,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+15-RC-317348,no_signal,561612,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,0
+15-RC-338868,no_signal,449210,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1
+15-RC-358760,no_signal,611699,6,High,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,0
+15-RC-366955,no_signal,711130,6,Medium,non-target,YK,2026-12-06,non-target,Medium,non-target,non-target,not target,not target,15.68421052631579,1

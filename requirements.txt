@@ -1,0 +1,13 @@
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+pyarrow>=14
+PyYAML>=6.0
+openpyxl>=3.1
+requests>=2.31
+pypdf>=4.0
+rapidfuzz>=3.0
+statsmodels>=0.14
+pyfixest>=0.70
+matplotlib>=3.8
+pytest>=8.0

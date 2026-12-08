@@ -1,0 +1,6 @@
+covariate,cells,cells_observed,events,events_in_observed_cells,establishment_weighted_mean,event_weighted_mean,prereg_status
+emp_growth_l1,53755,10502,40.0,16.0,0.017406652774124454,-0.014333026206677812,frozen
+wage_growth_l1,53755,10502,40.0,16.0,0.033479084531618526,0.00477739352215073,frozen
+prior_ca_a13_4q,53755,53755,40.0,40.0,0.040082595469145665,0.25,frozen
+prior_ca_a5_4q,53755,53755,40.0,40.0,0.024901854149317653,0.075,frozen
+prior_rc_4q,53755,53755,40.0,40.0,0.010439149572576944,0.05,frozen
