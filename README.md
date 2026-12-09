@@ -123,6 +123,71 @@ suppression by group); in descriptive mode it adds one, binned descriptive rates
 versions and a CSV twin in `outputs/figures_data/`. The figures of the model path (hypothesis estimates, sensitivity
 forest, rootogram, holdout calibration, forecast comparison) were not produced.
 
+### Exploratory additions after the freeze (deviation log DL-3 to DL-5)
+
+These outputs were added after the freeze. They are labelled exploratory and hold counts only: no tests, no models.
+Two rules were set before any of them was drawn. All-industry RC petitions filed in 2024–2025 and every NLRB election
+result are sealed for the follow-up study (protocol v3). Employer names appear only for sites with a petitioned unit
+of 1,000 or more workers; every other site stays anonymous, in line with the purpose stated in section 1.
+
+**Maps.** The 47 study-industry petitions (40 in the panel) fall in 25 counties, and Hamilton TN (6), Guilford NC (4)
+and Maury TN (4) hold 14 of them (figure 11a). In all industries, 594 RC petitions were filed in 2015–2023: 519 are
+mapped to 141 of the 467 counties, 75 have no county, and the ten largest counties hold 37% of the mapped petitions
+(figure 11b). Manufacturing organizing and general organizing happened in different places. The five counties with
+the most petitions in all industries (Fulton GA 40, Shelby TN 29, Mecklenburg NC 21, DeKalb GA 17, Jefferson AL 16)
+hold 3 study-industry petitions in 2015–2023, and two of the ten counties with two or more study-industry petitions
+(Maury TN, Peach GA) had none in any other industry (`outputs/exploratory/t2_county_contrast.csv`). Counts are not
+adjusted for the size of the local economy.
+
+![Study-industry RC petitions by county, 2015–2025](figures/fig11a_target_rc_map.png)
+
+![RC petitions in all industries by county, 2015–2023](figures/fig11b_all_rc_2015_2023_map.png)
+
+**Campaign features** (`outputs/exploratory/campaign_tables.md`). The 47 petitions come from 33 sites and name 28,069
+workers (median unit 146). Nine petitions at five sites named 1,000 or more workers and hold 82% of the workers; 32
+named fewer than 200. The machinists (IAM) filed the most petitions (13, including nine of the 12 in aerospace), and
+the UAW's 12 petitions cover 51% of the workers. Building-trades unions (plumbers and pipefitters, carpenters,
+boilermakers) filed 8, seven in machinery and seven since 2020. Fifteen petitions (32%) were repeat petitions at a site
+with an earlier petition in another campaign, and the nine sites with two or more petitions hold 23 of the 47. Figure 12
+gives one row per site.
+
+![Study-industry RC petitions by site, 2015–2025](figures/fig12_target_rc_sites_timeline.png)
+
+A site is the same employer key or first distinctive word in the same state and city. One site was merged by hand (an
+employer name variant in the same city); the merge list is kept outside the repository and is available on request
+(DL-5). Same-county, same-industry pairs with different employers or street addresses were kept apart.
+
+**Case comparison: the five sites with a unit of 1,000 or more workers.** Outcomes come from news reports only; NLRB
+results were not read.
+
+| Site | Petitions, 2015–2025 | Earlier attempt | Narrower unit | Headquarters | Petitioning union | Employer stance (reported) | Outcome (reported) |
+|---|---|---|---|---|---|---|---|
+| Volkswagen, Chattanooga TN | 4 | 2014 plant-wide vote lost, 712–626 [1] | 2015, skilled trades, 164 workers | Germany | UAW | Neutral, per analysts [5] | 2015 won 108–44 [2]; 2019 lost 776–833 [3]; 2024 won 2,628–985 [4] |
+| Boeing, North Charleston SC | 3 | 2015 petition withdrawn before the vote [6] | 2018, flight-line technicians, 180 workers | United States | IAM | Union's account of 2015: threats, harassment, political interference [7] | 2017 lost, 74% against [7]; 2018 won 104–65 [8] |
+| Mercedes-Benz, Vance AL | 1 | None in the data | None | Germany | UAW | Anti-union campaign, per analysts [5] | 2024 lost 2,045–2,642 [9] |
+| Blue Bird, Fort Valley GA | 2 (refiled) | 2001 UAW petition withdrawn before a vote [10] | None | United States | USW (the UAW represents another bus maker [11]) | Campaigned against the union; USW filed seven ULP charges [12] | 2023 won 697–435 [13] |
+| Electrolux, Springfield TN | 1 | None in the data | None | Sweden | Teamsters (IBEW began a drive at the plant in 2017 [14]) | Not found | Not found |
+
+The common features are hypotheses for the follow-up study, not findings: repeat attempts at the same plant (three
+sites), a narrower unit winning after a plant-wide loss (two sites), different employer stances (Volkswagen and
+Mercedes-Benz), and petitioning unions other than the union usual for the product (two sites). Five sites chosen by
+unit size cannot show what decides outcomes.
+
+Sources: [1] [Courthouse News, 2019](https://www.courthousenews.com/vws-lone-u-s-plant-narrowly-rejects-union-representation/);
+[2] [WMOT/AP, 2015](https://www.wmot.org/business/2015-12-07/united-auto-workers-win-vote-at-volkswagens-chattanooga-plant);
+[3] [NPR, 2019](https://www.npr.org/2019/06/15/733074989/tennessee-workers-reject-union-at-volkswagen-plant-again);
+[4] [CBS News, 2024](https://www.cbsnews.com/news/vw-volkswagen-uaw);
+[5] [ABC News, 2024](https://abc7.com/post/mercedes-benz-workers-in-alabama-vote-no-to-joining-union/14833369/);
+[6] [AIN, 2017](https://backend.ainonline.com/aviation-news/aerospace/2017-02-16/machinists-union-fails-bid-organize-boeing-south-carolina);
+[7] [Berkeley Law, The Network, 2017](https://sites.law.berkeley.edu/thenetwork/2017/03/07/workers-reject-union-at-boeings-south-carolina-facilities/);
+[8] [Charleston City Paper, 2018](https://charlestoncitypaper.com/2018/06/01/104-boeing-workers-in-north-charleston-voted-to-unionize-on-thursday/);
+[9] [PBS NewsHour/AP, 2024](https://www.pbs.org/newshour/politics/employees-at-alabama-mercedes-plants-vote-56-percent-against-union-slowing-uaw-effort-in-south);
+[10] [Atlanta News First, 2023](https://www.atlantanewsfirst.com/2023/05/11/workers-georgia-school-bus-maker-blue-bird-begin-voting-whether-unionize/);
+[11] [Jacobin, 2023](https://jacobin.com/2023/05/electric-bus-manufacturing-workers-united-steelworkers-union-georgia-win);
+[12] [Labor Notes, 2023](https://labornotes.org/2023/05/union-win-bus-company-electrifies-georgia);
+[13] [Insurance Journal/AP, 2023](https://www.insurancejournal.com/news/southeast/2023/05/19/721503.htm);
+[14] [IBEW Electrical Worker, 2017](https://www.ibew.org/articles/17ElectricalWorker/EW1711/Cooper.1117.html).
+
 ## 5. Build status: verified facts so far
 
 From the NLRB case snapshot used in the first build (labordata nightly mirror downloaded 2026-11-17, latest filing
@@ -247,9 +312,11 @@ src/figures.py            figures (light/dark) with CSV twins
 src/audit.py              independent recomputation checks
 scripts/                  download check + manifest, freeze/verify, RC/RM raw extract, coding workbook,
                           assisted suggestions (draw/seal/exposure/unseal), second coder, petition evidence fetch,
-                          verification sheet, publication export
+                          verification sheet, publication export,
+                          exploratory maps and campaign tables (after the freeze)
 docs/                     protocol, data sources, coding manual, data dictionary, portfolio brief
 data/manual/              human coding inputs (review sheet, seed file, county overrides)
+outputs/exploratory/      post-freeze exploratory counts and tables (deviation log DL-3 to DL-5)
 tests/                    unit tests and end-to-end fixture run
 ```
 
