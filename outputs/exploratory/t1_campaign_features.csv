@@ -1,0 +1,20 @@
+dimension,category,petitions,sites,workers,worker_share
+Unit size (workers on petition),<50,9,7,262,0.009334140867148812
+Unit size (workers on petition),50-199,23,19,2951,0.10513377747693185
+Unit size (workers on petition),200-999,5,4,1807,0.06437707078983933
+Unit size (workers on petition),1000+,9,5,23049,0.82115501086608
+Unit size (workers on petition),unknown,1,1,0,0.0
+Petitioning union,IAM,13,11,6449,0.22975524600092628
+Petitioning union,UAW,12,7,14224,0.5067512202073462
+Petitioning union,Building trades,8,6,578,0.02059211229470234
+Petitioning union,IUE-CWA,4,2,553,0.019701449998218674
+Petitioning union,USW,4,3,2989,0.10648758416758702
+Petitioning union,RWDSU/UFCW,3,2,289,0.01029605614735117
+Petitioning union,IBEW,2,1,987,0.035163347465175104
+Petitioning union,Teamsters,1,1,2000,0.07125298371869322
+Site history,first petition at site,31,31,14386,0.5125227118885604
+Site history,refiled in the same campaign,1,1,1350,0.048095764010117927
+Site history,repeat petition at site,15,8,12333,0.43938152410132175
+Period,2015-2019,24,17,14090,0.5019772702981937
+Period,2020-2023Q2,15,13,3902,0.13901457123517047
+Period,2023Q3-2025,8,7,10077,0.3590081584666358

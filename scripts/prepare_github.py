@@ -27,7 +27,8 @@ TOP_FILES = ["README.md", "README_KR.md", "LICENSE", "CITATION.cff", ".gitignore
              "run_pipeline.py"]
 TREES = ["config", "docs", "scripts", "src", "tests"]
 OUTPUT_FILES = ["outputs/freeze_record.md", "outputs/deviation_log.md"]
-OUTPUT_TREES = ["outputs/audit", "outputs/coding", "outputs/descriptive", "outputs/feasibility", "outputs/figures_data"]
+OUTPUT_TREES = ["outputs/audit", "outputs/coding", "outputs/descriptive", "outputs/exploratory", "outputs/feasibility",
+                "outputs/figures_data"]
 MANUAL_ALWAYS = ["README.md", "assist_blind.json", "assist_sealed.b64", "assist_suggestions.csv", "county_overrides.csv",
                  "employer_naics_seed.csv", "second_coder_sample.json"]
 CODING_FILES = ["naics_review_RC_RM.xlsx"]
