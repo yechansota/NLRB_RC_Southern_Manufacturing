@@ -537,7 +537,7 @@ def write_instructions(ws, cfg, d: pd.DataFrame) -> None:
     r += 1
     for t in [f"{L['assist_group']}~{L['assist_flags']} 열은 사건 기록과 공개 문서(회사·정부 문서, 보도, NAICS 정의)로 만든 "
               "1차 제안입니다. 코드가 아니라 근거 요약이며, 확인한 뒤에만 노란색 열에 옮깁니다.",
-              "제안 작성에는 Claude(Anthropic, Claude Opus 5.5)의 도움을 받았습니다. 예측변수 자료(카운티 노동시장 지표)는 "
+              "제안 작성에는 AI 도구의 도움을 받았습니다. 예측변수 자료(카운티 노동시장 지표)는 "
               "쓰지 않았습니다. 방법: docs/CODING_MANUAL.md 7절.",
               f"제안이 열려 있는 사건 {opened:,}건({cover}) · 봉인된 블라인드 표본 {sealed}건(RC 2015~2025년에서 추출). "
               "RM과 2013~2014년 RC는 블라인드 표본이 없으므로 일치도 추정을 그 사건들로 넓히지 않습니다.",

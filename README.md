@@ -211,7 +211,7 @@ record and is removed by the exclusion list in `config/prereg.yaml`, which leave
   documented employers and manual review. A code counts only with a confidence tier and the reviewer's initials, only
   High/Medium codings enter the primary analysis, and the share left unclassified is reported. County comes from
   addresses, ZIP and place relationships, with tiers. First-pass industry suggestions were drafted with an AI tool
-  (Claude, Anthropic) from case records and public documents; the author codes every case. A 10% blind sample of the
+  from case records and public documents; the author codes every case. A 10% blind sample of the
   2015–2025 RC petitions was sealed before coding. The blind cases were coded with a separate review file of
   recommendations in view, so the agreement is reported as agreement between that review and the sealed suggestions,
   for all 76 cases and for those whose employer shows no suggestion or draft code in another case, and not as coding

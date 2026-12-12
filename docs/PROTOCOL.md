@@ -48,7 +48,7 @@ petition of each 180-day campaign episode; unique employers; petitioned unit siz
 NLRB records carry no industry code, so the NAICS group is coded by hand from the case record and public evidence
 (`docs/CODING_MANUAL.md`). A code counts as reviewed only when it carries a tier and the reviewer's initials; codes
 entered without initials are drafts, which the pipeline treats as unreviewed and which block the freeze. First-pass
-suggestions were drafted with the help of an AI tool (Claude, Anthropic; model Claude Opus 5.5) from case records and
+suggestions were drafted with the help of an AI tool from case records and
 public documents only, never from predictor data: batch 1 covers the 765 RC petitions of 2015–2025, batch 2 the 179
 RM petitions and RC petitions of 2013–2014. They sit beside the coder's columns as evidence; the coder assigns every
 code, and a suggestion never carries the High tier. Before any batch-1 suggestion was written, a 10% blind sample (76

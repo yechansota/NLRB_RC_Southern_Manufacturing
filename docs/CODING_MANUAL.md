@@ -147,7 +147,7 @@ Every RC case is coded by hand because the records carry no industry code. To sp
 suggestion is placed next to the coder's columns. A suggestion is evidence, not a code: the coder checks its sources
 and enters the code in Q–X.
 
-- **Tool.** The suggestions were drafted with the help of Claude (Anthropic), model Claude Opus 5.5, from the case
+- **Tool.** The suggestions were drafted with the help of an AI tool from the case
   records and public sources. The coder decides every code. COPE asks authors who use AI tools in collecting or
   analysing data to disclose in the methods how the tool was used and which tool it was (COPE, 2023).
 - **Scope.** Batch 1 (2026-11-24): RC petitions filed 2015–2025 in the extract, 765 cases. Batch 2 (2026-11-25): RM
@@ -213,7 +213,7 @@ an independent measure; report it separately.
 **Coding entered on 2026-12-06.** The 76 blind cases and the 867 other cases were entered by script from decision
 files prepared with review helper workbooks. The blind helper labels its recommendations as research
 recommendations, and its column for a row-by-row source check is empty; the author's own decisions are recorded
-for 14 blind boundary cases and 16 cases of the first-priority review. The author states that Gemini was used only to
+for 14 blind boundary cases and 16 cases of the first-priority review. The author states that a second AI tool was used only to
 help run code; the tool that produced the helper recommendations is not recorded. Two consequences follow. Blind
 agreement compares the helper's recommendations (with the author's 14 decisions) with the sealed suggestions, not
 coding without any proposal. On rows outside the verification set below, the initials record the author's acceptance

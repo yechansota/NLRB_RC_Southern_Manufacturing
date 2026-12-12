@@ -42,7 +42,7 @@ RAW_SUFFIXES = {".pdf", ".db", ".sqlite", ".zip", ".gz", ".parquet", ".7z"}
 MAX_BYTES = 50 * 1024 * 1024
 TEXT_SUFFIXES = {".md", ".py", ".yaml", ".yml", ".csv", ".txt", ".json", ".cff", ".ini", ""}
 EMAIL = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
-EMAIL_OK = {"you@example.org", "noreply@anthropic.com"}
+EMAIL_OK = {"you@example.org"}
 REVIEW_TERMS = re.compile(r"\b(mobis|hyundai)\b", re.I)
 CODING_IGNORE = re.compile(r"^data/manual/naics_review\*\.xlsx\s*$", re.M)
 
